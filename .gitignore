@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+ENV.bak/
+
+# Installer logs
+pip-log.txt
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Local config / secrets
+.env
+.env.*
+instance/
+secrets.toml
+
+# Streamlit secrets
+.streamlit/secrets.toml
+.streamlit/secrets*
+
+# Misc
+*.pyc
+*.pyo
+*.pyd

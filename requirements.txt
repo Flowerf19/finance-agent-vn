@@ -1,0 +1,3 @@
+# requirements.txt
+# Purpose: list runtime and dev dependencies (e.g., fastapi, uvicorn, streamlit, pytest).
+# Add real package pins when preparing the environment.
